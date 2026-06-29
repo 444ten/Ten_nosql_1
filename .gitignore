@@ -1,0 +1,12 @@
+.env
+dataset.csv
+*.csv
+__pycache__/
+*.pyc
+.venv/
+venv/
+env/
+*.zip
+.DS_Store
+check_env.py
+docker-compose.yml
